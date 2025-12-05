@@ -1,0 +1,274 @@
+/* Reset básico */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Cores Base (iguais ao index) */
+:root {
+    --vermelho-principal: #b13636;
+    --verde-principal: #4CAF50;
+    --branco-fundo: #FFFFFF;
+    --texto-escuro: #333333;
+    --fundo-claro: #f7f7f7;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    line-height: 1.6;
+    color: var(--texto-escuro);
+    background-color: var(--branco-fundo);
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+/* --- Header (Igual ao index) --- */
+header {
+    background-color: var(--vermelho-principal);
+    color: white;
+    padding: 20px 0;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+
+header .container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo-title {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.logo-title img {
+    width: 60px;
+    height: auto;
+}
+
+header h1 {
+    font-size: 2.5em;
+    font-weight: 700;
+    margin: 0;
+    letter-spacing: 1px;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    gap: 30px;
+    margin: 0;
+}
+
+nav ul li a {
+    color: white;
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 1.2em;
+    padding: 5px 0;
+    transition: color 0.3s ease, border-bottom 0.3s ease;
+}
+
+nav ul li a:hover {
+    color: var(--verde-principal);
+    border-bottom: 3px solid var(--verde-principal);
+}
+
+/* --- Hero Section (Variação: Gradiente sutil) --- */
+.hero {
+    background: linear-gradient(to right, var(--fundo-claro), var(--branco-fundo));
+    color: var(--texto-escuro);
+    text-align: center;
+    padding: 120px 0;
+    position: relative;
+}
+
+.hero .container {
+    position: relative;
+    z-index: 2;
+}
+
+.hero h2 {
+    font-size: 3.5em;
+    margin-bottom: 20px;
+    font-weight: 700;
+    color: var(--vermelho-principal);
+}
+
+.hero p {
+    font-size: 1.3em;
+    margin-bottom: 40px;
+    max-width: 800px;
+    margin: 0 auto 40px;
+}
+
+/* --- Contact Sections (Variação: Fundo branco, cards com ícones) --- */
+.contact-section {
+    padding: 80px 0;
+    background-color: var(--branco-fundo);
+    text-align: center;
+}
+
+.contact-section h2 {
+    font-size: 2.5em;
+    margin-bottom: 40px;
+    font-weight: 700;
+    color: var(--vermelho-principal);
+}
+
+.contact-info {
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: wrap;
+    gap: 30px;
+}
+
+.info-card {
+    background-color: var(--fundo-claro);
+    border: 2px solid var(--verde-principal);
+    border-radius: 10px;
+    padding: 30px;
+    width: 22%;
+    min-width: 250px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+    transition: transform 0.3s ease;
+}
+
+.info-card:hover {
+    transform: translateY(-5px);
+}
+
+.info-card i {
+    font-size: 3em;
+    color: var(--verde-principal);
+    margin-bottom: 15px;
+}
+
+.info-card h3 {
+    font-size: 1.5em;
+    margin-bottom: 15px;
+    color: var(--vermelho-principal);
+}
+
+.info-card p {
+    font-weight: 400;
+}
+
+.info-card a {
+    color: var(--texto-escuro);
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+
+.info-card a:hover {
+    color: var(--verde-principal);
+}
+
+/* Formulário */
+.contact-form {
+    max-width: 600px;
+    margin: 0 auto;
+    text-align: left;
+}
+
+.form-group {
+    margin-bottom: 20px;
+}
+
+.form-group label {
+    display: block;
+    font-weight: 600;
+    margin-bottom: 5px;
+    color: var(--texto-escuro);
+}
+
+.form-group input,
+.form-group textarea {
+    width: 100%;
+    padding: 10px;
+    border: 2px solid var(--verde-principal);
+    border-radius: 5px;
+    font-family: 'Poppins', sans-serif;
+    font-size: 1em;
+}
+
+.form-group input:focus,
+.form-group textarea:focus {
+    outline: none;
+    border-color: var(--vermelho-principal);
+}
+
+.btn {
+    background-color: var(--vermelho-principal);
+    color: white;
+    padding: 15px 30px;
+    text-decoration: none;
+    border-radius: 5px;
+    font-weight: 600;
+    box-shadow: 0 4px 15px rgba(211, 47, 47, 0.3);
+    transition: transform 0.3s ease, box-shadow 0.3s ease, background-color 0.3s ease;
+    border: none;
+    cursor: pointer;
+    display: block;
+    margin: 0 auto;
+}
+
+.btn:hover {
+    background-color: var(--verde-principal);
+    transform: translateY(-3px);
+    box-shadow: 0 6px 20px rgba(76, 175, 80, 0.4);
+}
+
+/* Mapa */
+#mapa iframe {
+    border-radius: 10px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+}
+
+/* --- Footer (Igual ao index) --- */
+footer {
+    background-color: var(--vermelho-principal);
+    color: white;
+    text-align: center;
+    padding: 30px 0;
+}
+
+footer p {
+    font-weight: 300;
+}
+
+/* --- Responsividade --- */
+@media (max-width: 768px) {
+    header .container {
+        flex-direction: column;
+        gap: 15px;
+    }
+    nav ul {
+        gap: 15px;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+    nav ul li a {
+        font-size: 1.1em;
+    }
+    .contact-info {
+        flex-direction: column;
+        align-items: center;
+    }
+    .info-card {
+        width: 100%;
+        max-width: 400px;
+    }
+    .hero h2 {
+        font-size: 2.5em;
+    }
+    #mapa iframe {
+        height: 300px;
+    }
+}

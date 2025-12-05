@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sabor Italiano - Menu</title>
+    <link rel="stylesheet" href="css/menu.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <div class="logo-title">
+                <img src="imagens/logoatt.png" alt="Logo Sabor Italiano">
+                <h1>Sabor Italiano</h1>
+            </div>
+            <nav>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="menu.html">Menu</a></li>
+                    <li><a href="sobre.html">Sobre</a></li>
+                    <li><a href="#contato">Contacto</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section id="menu-hero" class="hero">
+            <div class="container">
+                <h2>Nosso Menu Completo</h2>
+                <p>Descubra pratos autênticos da Itália, preparados com ingredientes frescos e paixão.</p>
+                <!-- Carrossel de Imagens -->
+                <div id="carouselExampleCaptions" class="carousel slide">
+  <div class="carousel-indicators">
+    <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1"></button>
+    <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="1" aria-label="Slide 2"></button>
+    <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="2" aria-label="Slide 3"></button>
+  </div>
+  <div class="carousel-inner">
+    <div class="carousel-item active">
+      <img src="imagens/pastacarbo.jpg" class="d-block w-100" alt="...">
+      <div class="carousel-caption d-none d-md-block">
+      </div>
+    </div>
+    <div class="carousel-item">
+      <img src="imagens/pizzamargh.jpg" class="d-block w-100" alt="...">
+      <div class="carousel-caption d-none d-md-block">
+      </div>
+    </div>
+    <div class="carousel-item">
+      <img src="imagens/tiramisu.jpg" class="d-block w-100" alt="...">
+      <div class="carousel-caption d-none d-md-block">
+      </div>
+    </div>
+  </div>
+  <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide="prev">
+    <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+    <span class="visually-hidden">Previous</span>
+  </button>
+  <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide="next">
+    <span class="carousel-control-next-icon" aria-hidden="true"></span>
+    <span class="visually-hidden">Next</span>
+  </button>
+</div>
+            </div>
+        </section>
+
+        <section id="menu" class="menu-section">
+            <div class="container">
+                <h2>Categorias do Menu</h2>
+                
+                <div class="menu-category">
+                    <h3>Entradas</h3>
+                    <div class="menu-items">
+                        <div class="menu-item">
+                            <img src="imagens/bruschetta.jpg" alt="Bruschetta">
+                            <h4>Bruschetta</h4>
+                            <p>Pão torrado com tomate, manjericão e azeite de oliva.</p>
+                            <span class="price">€6.50</span>
+                        </div>
+                        <div class="menu-item">
+                            <img src="imagens/antipasto.jpg" alt="Antipasto Misto">
+                            <h4>Antipasto Misto</h4>
+                            <p>Seleção de queijos, embutidos e azeitonas.</p>
+                            <span class="price">€9.00</span>
+                        </div>
+                        <div class="menu-item">
+                            <img src="imagens/mozzarella-salad.jpg" alt="Salada Caprese">
+                            <h4>Salada Caprese</h4>
+                            <p>Tomate, mozzarella e manjericão com azeite.</p>
+                            <span class="price">€7.50</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="menu-category">
+                    <h3>Pratos Principais</h3>
+                    <div class="menu-items">
+                        <div class="menu-item">
+                            <img src="imagens/pastacarbo.jpg" alt="Pasta Carbonara">
+                            <h4>Pasta Carbonara</h4>
+                            <p>Massa com bacon, ovos e queijo parmesão.</p>
+                            <span class="price">€12.50</span>
+                        </div>
+                        <div class="menu-item">
+                            <img src="imagens/pizzamargh.jpg" alt="Pizza Margherita">
+                            <h4>Pizza Margherita</h4>
+                            <p>Molho de tomate, mozzarella e manjericão.</p>
+                            <span class="price">€10.00</span>
+                        </div>
+                        <div class="menu-item">
+                            <img src="imagens/osso.jpg" alt="Osso Buco">
+                            <h4>Osso Buco</h4>
+                            <p>Carne de vitela cozida lentamente com legumes.</p>
+                            <span class="price">€18.00</span>
+                        </div>
+                        <div class="menu-item">
+                            <img src="imagens/lasagna.jpg" alt="Lasanha Bolonhesa">
+                            <h4>Lasanha Bolonhesa</h4>
+                            <p>Camadas de massa, carne moída e queijo.</p>
+                            <span class="price">€14.00</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="menu-category">
+                    <h3>Sobremesas</h3>
+                    <div class="menu-items">
+                        <div class="menu-item">
+                            <img src="imagens/tiramisu.jpg" alt="Tiramisu">
+                            <h4>Tiramisu</h4>
+                            <p>Café, mascarpone e cacau.</p>
+                            <span class="price">€5.50</span>
+                        </div>
+                        <div class="menu-item">
+                            <img src="imagens/panna.jpg" alt="Panna Cotta">
+                            <h4>Panna Cotta</h4>
+                            <p>Creme cozido com frutas vermelhas.</p>
+                            <span class="price">€6.00</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="menu-category">
+                    <h3>Bebidas</h3>
+                    <div class="menu-items">
+                        <div class="menu-item">
+                            <img src="imagens/vinho.jpg" alt="Vinho Tinto">
+                            <h4>Vinho Tinto (Copo)</h4>
+                            <p>Seleção italiana de qualidade.</p>
+                            <span class="price">€4.50</span>
+                        </div>
+                        <div class="menu-item">
+                            <img src="imagens/cappuccino.jpg" alt="Cappuccino">
+                            <h4>Cappuccino</h4>
+                            <p>Café expresso com leite vaporizado.</p>
+                            <span class="price">€3.00</span>
+                        </div>
+                        <div class="menu-item">
+                            <img src="imagens/limoncello.jpg" alt="Limoncello">
+                            <h4>Limoncello</h4>
+                            <p>Licor italiano de limão.</p>
+                            <span class="price">€5.00</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2025 Sabor Italiano. Todos os direitos reservados.</p>
+            <p>Endereço: Rua Jõao Marques, 13 - Braga</p>
+        </div>
+    </footer>
+
+    <script>
+        let currentSlide = 0;
+        const slides = document.querySelectorAll('.carousel-item');
+
+        function changeSlide(direction) {
+            if (slides.length === 0) return; // Verificação de segurança
+            slides[currentSlide].classList.remove('active');
+            currentSlide = (currentSlide + direction + slides.length) % slides.length;
+            slides[currentSlide].classList.add('active');
+        }
+
+        // Auto-slide opcional (a cada 5 segundos)
+        setInterval(() => changeSlide(1), 5000);
+    </script>
+</body>
+</html>

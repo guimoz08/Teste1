@@ -1,0 +1,246 @@
+/* Reset básico */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Cores Base (iguais ao index) */
+:root {
+    --vermelho-principal: #b13636;
+    --verde-principal: #4CAF50;
+    --branco-fundo: #FFFFFF;
+    --texto-escuro: #333333;
+    --fundo-claro: #f7f7f7;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    line-height: 1.6;
+    color: var(--texto-escuro);
+    background-color: var(--branco-fundo);
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+/* --- Header (Igual ao index) --- */
+header {
+    background-color: var(--vermelho-principal);
+    color: white;
+    padding: 20px 0;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+
+header .container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo-title {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.logo-title img {
+    width: 60px;
+    height: auto;
+}
+
+header h1 {
+    font-size: 2.5em;
+    font-weight: 700;
+    margin: 0;
+    letter-spacing: 1px;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    gap: 30px;
+    margin: 0;
+}
+
+nav ul li a {
+    color: white;
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 1.2em;
+    padding: 5px 0;
+    transition: color 0.3s ease, border-bottom 0.3s ease;
+}
+
+nav ul li a:hover {
+    color: var(--verde-principal);
+    border-bottom: 3px solid var(--verde-principal);
+}
+
+/* --- Hero Section (Variação: Gradiente sutil para diferenciar) --- */
+.hero {
+    background: linear-gradient(to right, var(--branco-fundo), var(--fundo-claro));
+    color: var(--texto-escuro);
+    text-align: center;
+    padding: 120px 0;
+    position: relative;
+}
+
+.hero .container {
+    position: relative;
+    z-index: 2;
+}
+
+.hero h2 {
+    font-size: 3.5em;
+    margin-bottom: 20px;
+    font-weight: 700;
+    color: var(--vermelho-principal);
+}
+
+.hero p {
+    font-size: 1.3em;
+    margin-bottom: 40px;
+    max-width: 800px;
+    margin: 0 auto 40px;
+}
+
+/* --- About Sections (Variação: Fundo claro, cards para equipe) --- */
+.about-section {
+    padding: 80px 0;
+    background-color: var(--fundo-claro);
+    text-align: center;
+}
+
+.about-section h2 {
+    font-size: 2.5em;
+    margin-bottom: 40px;
+    font-weight: 700;
+    color: var(--vermelho-principal);
+}
+
+.about-section p {
+    font-size: 1.1em;
+    max-width: 800px;
+    margin: 0 auto 40px;
+    line-height: 1.8;
+}
+
+.about-image {
+    width: 100%;
+    max-width: 600px;
+    height: auto;
+    border-radius: 10px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+    margin-top: 20px;
+}
+
+.values {
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: wrap;
+    gap: 30px;
+}
+
+.value {
+    background-color: var(--branco-fundo);
+    border: 2px solid var(--verde-principal);
+    border-radius: 10px;
+    padding: 30px;
+    width: 30%;
+    min-width: 250px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+    transition: transform 0.3s ease;
+}
+
+.value:hover {
+    transform: translateY(-5px);
+}
+
+.value h3 {
+    font-size: 1.5em;
+    margin-bottom: 15px;
+    color: var(--verde-principal);
+}
+
+.team {
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: wrap;
+    gap: 30px;
+}
+
+.team-member {
+    background-color: var(--branco-fundo);
+    border: 2px solid var(--verde-principal);
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+    width: 30%;
+    min-width: 250px;
+    transition: transform 0.3s ease;
+}
+
+.team-member:hover {
+    transform: translateY(-5px);
+}
+
+.team-member img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+}
+
+.team-member h3 {
+    margin: 20px 0 10px;
+    font-size: 1.5em;
+    font-weight: 600;
+    color: var(--vermelho-principal);
+}
+
+.team-member p {
+    padding: 0 20px 20px;
+    font-weight: 400;
+}
+
+/* --- Footer (Igual ao index) --- */
+footer {
+    background-color: var(--vermelho-principal);
+    color: white;
+    text-align: center;
+    padding: 30px 0;
+}
+
+footer p {
+    font-weight: 300;
+}
+
+/* --- Responsividade --- */
+@media (max-width: 768px) {
+    header .container {
+        flex-direction: column;
+        gap: 15px;
+    }
+    nav ul {
+        gap: 15px;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+    nav ul li a {
+        font-size: 1.1em;
+    }
+    .values, .team {
+        flex-direction: column;
+        align-items: center;
+    }
+    .value, .team-member {
+        width: 100%;
+        max-width: 400px;
+    }
+    .hero h2 {
+        font-size: 2.5em;
+    }
+}

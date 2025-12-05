@@ -1,0 +1,276 @@
+/* Reset básico */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Cores Base */
+:root {
+    --vermelho-principal: #b13636; /* Vermelho vibrante */
+    --verde-principal: #4CAF50; /* Verde italiano */
+    --branco-fundo: #FFFFFF;
+    --texto-escuro: #333333;
+    --fundo-claro: #f7f7f7; /* Cinza bem claro para seções */
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    line-height: 1.6;
+    color: var(--texto-escuro);
+    background-color: var(--branco-fundo);
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+/* --- Header e Navegação (Layout do último pedido) --- */
+header {
+    background-color: var(--vermelho-principal); 
+    color: white;
+    padding: 20px 0;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+
+header .container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo-title {
+    display: flex;
+    align-items: center;
+    gap: 15px; 
+}
+
+.logo-title img {
+    width: 60px;
+    height: auto;
+}
+
+header h1 {
+    font-size: 2.5em;
+    font-weight: 700;
+    margin: 0;
+    letter-spacing: 1px;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    gap: 30px;
+    margin: 0;
+}
+
+nav ul li a {
+    color: white;
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 1.2em; /* Links maiores */
+    padding: 5px 0;
+    transition: color 0.3s ease, border-bottom 0.3s ease;
+}
+
+nav ul li a:hover {
+    color: var(--verde-principal);
+    border-bottom: 3px solid var(--verde-principal);
+}
+
+/* --- Hero Section (Layout do último pedido) --- */
+.hero {
+    /* Fundo Branco + Imagem de Fundo */
+    background: var(--branco-fundo) url('restaurant-bg.jpg'); 
+    background-size: cover;
+    background-position: center;
+    color: var(--texto-escuro); 
+    text-align: center;
+    padding: 120px 0;
+    position: relative;
+}
+
+.hero::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    /* Camada semi-transparente BRANCA */
+    background: rgba(255, 255, 255, 0.85); 
+    z-index: 1;
+}
+
+.hero .container {
+    position: relative;
+    z-index: 2;
+}
+
+.hero h2 {
+    font-size: 3.5em;
+    margin-bottom: 20px;
+    font-weight: 700;
+    color: var(--vermelho-principal); 
+}
+
+.hero p {
+    font-size: 1.3em;
+    margin-bottom: 40px;
+    font-weight: 400;
+    max-width: 800px;
+    margin: 0 auto 40px;
+}
+
+.btn {
+    background-color: var(--vermelho-principal); 
+    color: white;
+    padding: 15px 30px;
+    text-decoration: none;
+    border-radius: 5px;
+    font-weight: 600;
+    box-shadow: 0 4px 15px rgba(211, 47, 47, 0.3);
+    transition: transform 0.3s ease, box-shadow 0.3s ease, background-color 0.3s ease;
+}
+
+.btn:hover {
+    background-color: var(--verde-principal); 
+    transform: translateY(-3px);
+    box-shadow: 0 6px 20px rgba(76, 175, 80, 0.4);
+}
+
+/* --- Highlights (Destaques do Menu) - Retornando ao layout de cartões --- */
+.highlights {
+    padding: 80px 0;
+    text-align: center;
+    background-color: var(--fundo-claro); /* Fundo claro para contraste */
+}
+
+.highlights h2 {
+    font-size: 2.5em;
+    margin-bottom: 40px;
+    font-weight: 700;
+    color: var(--vermelho-principal); 
+}
+
+.dishes {
+    /* Configuração para dispor os cartões lado a lado */
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: wrap;
+    gap: 30px;
+}
+
+.dish {
+    background-color: var(--branco-fundo);
+    border: 2px solid var(--verde-principal); /* Borda verde */
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    width: 30%;
+    min-width: 280px;
+}
+
+.dish:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 12px 30px rgba(76, 175, 80, 0.2); 
+}
+
+.dish img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+}
+
+.dish h3 {
+    margin: 20px 0 10px;
+    font-size: 1.5em;
+    font-weight: 600;
+    color: var(--vermelho-principal); /* Vermelho */
+}
+
+.dish p {
+    padding: 0 20px 20px;
+    font-weight: 400;
+}
+
+/* --- Testimonials (Depoimentos) - Retornando ao layout de blocos --- */
+.testimonials {
+    padding: 80px 0;
+    background-color: var(--branco-fundo); /* Fundo branco */
+    text-align: center;
+}
+
+.testimonials h2 {
+    font-size: 2.5em;
+    margin-bottom: 40px;
+    font-weight: 700;
+    color: var(--vermelho-principal);
+}
+
+.testimonial {
+    background-color: var(--fundo-claro); /* Fundo cinza claro no bloco */
+    border-left: 5px solid var(--verde-principal);
+    border-radius: 4px;
+    padding: 30px;
+    margin: 20px auto;
+    max-width: 550px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+    text-align: left;
+}
+
+.testimonial p {
+    font-style: italic;
+    font-weight: 300;
+    margin-bottom: 10px;
+    font-size: 1.1em;
+}
+
+.testimonial cite {
+    font-weight: 600;
+    color: var(--verde-principal); /* Citação em verde */
+    display: block;
+    text-align: right;
+}
+
+/* --- Footer --- */
+footer {
+    background-color: var(--vermelho-principal); /* Footer em vermelho */
+    color: white;
+    text-align: center;
+    padding: 30px 0;
+}
+
+footer p {
+    font-weight: 300;
+}
+
+/* --- Responsividade (Mantida) --- */
+@media (max-width: 768px) {
+    header .container {
+        flex-direction: column;
+        gap: 15px;
+    }
+    nav ul {
+        gap: 15px;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+    nav ul li a {
+        font-size: 1.1em;
+    }
+    .dishes {
+        flex-direction: column;
+        align-items: center;
+    }
+    .dish {
+        width: 100%;
+        max-width: 400px;
+    }
+    .hero h2 {
+        font-size: 2.5em;
+    }
+}
